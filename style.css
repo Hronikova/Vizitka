@@ -1,0 +1,36 @@
+body {
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.business-card {
+  background-color: #ffd9da;
+  width: 340px;
+  height: 189px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+}
+.right {
+  padding: 20px;
+}
+h1 {
+  font-size: 20px;
+  color: #011c27;
+  margin: 0 0 2px;
+}
+
+h2 {
+  font-size: 12px;
+  color: #011c27;
+  margin: 0 0 8px;
+}
+
+p {
+  font-size: 12px;
+  color: #011c27;
+  margin: 2px;
+}
